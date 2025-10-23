@@ -1,0 +1,5 @@
+{
+  "name": "Stop Time Challenge",
+  "description": "Test your timing skills in this interactive game. The goal is to stop the looping timer exactly at the target second. You can adjust the speed of the timer to make the challenge easier or harder. Are you fast enough?",
+  "requestFramePermissions": []
+}
